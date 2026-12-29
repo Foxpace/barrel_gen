@@ -1,7 +1,22 @@
-# barrel_gen
+<p align="center">
+  <img src="docs/images/readme/icon.svg" width="132" alt="barrel_gen icon">
+</p>
 
-`barrel_gen` creates Dart barrel files: files that export the public Dart
-libraries in a package or folder.
+<h1 align="center">barrel_gen</h1>
+
+<p align="center">
+  Generate Dart export files for a folder, a package, or an entire monorepo.
+</p>
+
+<p align="center">
+  <img alt="Dart 3.12.2+" src="https://img.shields.io/badge/Dart-3.12.2%2B-0175C2?logo=dart&amp;logoColor=white">
+  <img alt="Builder build_runner" src="https://img.shields.io/badge/Builder-build_runner-215C8C">
+  <a href="LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/License-MIT-228363"></a>
+</p>
+
+## The idea
+
+When you add a Dart file, it’s easy to forget the matching `export`. When you move one, it’s easy to leave a broken path behind. A barrel collects those exports in one place. `barrel_gen` rebuilds it from the files on disk.
 
 For example, it can generate `lib/my_package.dart` from files under `lib/`:
 
