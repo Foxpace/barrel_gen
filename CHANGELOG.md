@@ -1,3 +1,8 @@
+## 0.1.2
+
+- chore: refresh the README, pin the Dart SDK in CI, and verify release tags
+  and changelog entries before publishing.
+
 ## 0.1.1
 
 - Exclude the standalone Flutter monorepo example from root Dart-only analysis.
