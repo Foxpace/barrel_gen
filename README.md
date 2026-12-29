@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/readme/icon.svg" width="132" alt="barrel_gen icon">
+  <img src="doc/images/readme/icon.svg" width="132" alt="barrel_gen icon">
 </p>
 
 <h1 align="center">barrel_gen</h1>
